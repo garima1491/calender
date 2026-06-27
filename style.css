@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: cursive;
+    background-color: burlywood;
+}
+
+.calendar-container {
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.months-name {
+    background-color: brown;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.day-name {
+    margin-top: 20px;
+    font-size: 22px;
+    color: rgb(77, 44, 4);
+}
+
+.day-number {
+    font-size: 80px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: black;
+}
+
+.year {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: rgb(77, 44, 4);
+}
+
